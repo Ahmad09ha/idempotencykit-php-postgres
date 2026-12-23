@@ -1,0 +1,28 @@
+{
+    "name": "idempotencykit/postgres",
+    "description": "PostgreSQL Standard and Transactional idempotency provider for PHP",
+    "type": "library",
+    "license": "MIT",
+    "require": {
+        "php": "^8.3",
+        "php-64bit": "*",
+        "ext-pdo": "*",
+        "ext-pdo_pgsql": "*",
+        "idempotencykit/core": "^0.1"
+    },
+    "autoload": {
+        "psr-4": {
+            "IdempotencyKit\\Postgres\\": "src/"
+        }
+    },
+    "homepage": "https://github.com/Ahmad09ha/IdempotencyKit",
+    "support": {
+        "issues": "https://github.com/Ahmad09ha/IdempotencyKit/issues",
+        "source": "https://github.com/Ahmad09ha/IdempotencyKit/tree/main/php/packages/postgres"
+    },
+    "keywords": [
+        "idempotency",
+        "idempotencykit",
+        "postgres"
+    ]
+}
